@@ -1,0 +1,4 @@
+interface:
+  display_name: "MySQL Read-Only Inspector"
+  short_description: "Inspect MySQL schemas and sample rows safely"
+  default_prompt: "Use $mysql-readonly-inspector to initialize a MySQL read-only connection and inspect databases, tables, or sample rows."
